@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Conner Brost
 
-<!--
-**reptinox/reptinox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer graduating from Montana State University with a Bachelor's degree in Computer Science in December 2026. I enjoy building practical, user-focused applications and solving challenging technical problems.
 
-Here are some ideas to get you started:
+### Featured Project — Indwell
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A full-stack Scripture memorization application featuring interactive recall exercises, personalized Scripture collections, progress tracking, and spaced repetition.
+
+Built with React, TypeScript, ASP.NET Core, and PostgreSQL.
+
+[Live Application](https://indwellmemory.com) · [Source Code](https://github.com/reptinox/indwell)
+
+### Technical Skills
+
+- **Languages:** Java, C#, TypeScript, JavaScript, Python, SQL
+- **Frontend:** React, HTML, CSS, Vite
+- **Backend:** ASP.NET Core, REST APIs, Entity Framework Core
+- **Databases:** PostgreSQL, SQLite
+- **Tools:** Git, Docker, Nginx
+
+### Connect
+
+- [Portfolio](https://reptinox.github.io/dev)
+- [Email](mailto:Conner.p.brost@gmail.com)
